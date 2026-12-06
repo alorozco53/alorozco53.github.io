@@ -36,10 +36,10 @@ navbar-links:
   - name: "Resume"
     children:
       - name: "CV"
-        url: "https://drive.google.com/open?id=1s5aMS8hCJnz3GxFSRvEuX6p6N2rYblP0"
+        url: "https://drive.google.com/file/d/1-2lVvhynRYSwExzbZ6XrQmUrv86iNDMg/view?usp=sharing"
         newtab: true
       - name: "Academic CV"
-        url: "https://drive.google.com/open?id=1C9rLy7kI6_K0YRRxmxtsFAw6G8c5AO8K"
+        url: "https://drive.google.com/file/d/1-2lVvhynRYSwExzbZ6XrQmUrv86iNDMg/view?usp=sharing"
         newtab: true
   - name: "Stack"
     url: "stack/science"

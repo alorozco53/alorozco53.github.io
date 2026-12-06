@@ -14,6 +14,13 @@ tags: [literature]
   - ICML 2024
 
 ### Workshop Publications
+- [_Weight-Space Autoencoders Transfer Knowledge Across Architectures_](https://openreview.net/forum?id=oSPLE2YnHf)
+  - **Albert Manuel Orozco Camacho**, Damian Falk, Damian Borth, Guy Wolf, Eugene Belilovsky, Boris Knyazev.
+  - NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality (Artifacts-as-Data), poster
+- [_Meta-Merging by Checkpoint Nowcasting_](https://openreview.net/forum?id=whl40fLEnM)
+  - **Albert Manuel Orozco Camacho**, Boris Knyazev, Eugene Belilovsky, Guy Wolf.
+  - ICML 2026 Workshop on Weight-Space Symmetries, poster
+  - [LatinX in AI Workshop at ICML 2026](https://openreview.net/forum?id=vpCMm8XePt)
 - <a href="https://openreview.net/forum?id=3-a_IGVzXRO" target="blank_">_Curating the Twitter Election Integrity Datasets for Better Online Troll Characterization_</a>
   - **Albert Manuel Orozco Camacho**, Reihaneh Rabbany.
   - LatinX in AI workshop at NeurIPS 2021
