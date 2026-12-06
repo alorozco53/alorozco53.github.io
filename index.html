@@ -6,10 +6,6 @@ use-site-title: true
 bigimg: [/img/futuristic-cityscape-at-night_800.jpg, /img/ai-cover.jpg]
 ---
 
-<div class="development-notice">
-  <strong>🚧 Under active development:</strong> We are continuing to improve this site, so content may change frequently.
-</div>
-
 <!-- a mamador quote -->
 <center>
   <h3>
@@ -38,6 +34,20 @@ bigimg: [/img/futuristic-cityscape-at-night_800.jpg, /img/ai-cover.jpg]
 
 {% include index_columns.html %}
 
+<!-- statement -->
+{% capture statement %}
+{% include statement.md %}
+{% endcapture %}
+{% assign statement_html = statement | markdownify | safe %}
+{{ statement_html }}
+
+<!-- news-->
+{% capture news_content %}
+{% include news.md %}
+{% endcapture %}
+{% assign news_html = news_content | markdownify | safe %}
+{{ news_html }}
+
 <div class="alert alert-info presentation-prototype" role="note">
   <h4>Talks &amp; Slides</h4>
   <p>
@@ -55,21 +65,6 @@ bigimg: [/img/futuristic-cityscape-at-night_800.jpg, /img/ai-cover.jpg]
     </a>
   </div>
 </div>
-
-<!-- statement -->
-{% capture statement %}
-{% include statement.md %}
-{% endcapture %}
-{% assign statement_html = statement | markdownify | safe %}
-{{ statement_html }}
-
-<!-- news-->
-{% capture news_content %}
-{% include news.md %}
-{% endcapture %}
-{% assign news_html = news_content | markdownify | safe %}
-{{ news_html }}
-
 
 <!-- in the future, I will add some social media stuff here... -->
 <!-- {% capture news_content %} -->

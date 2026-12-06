@@ -2,8 +2,20 @@
 
 ## 2026
 
+### December
+- `[13th]` I'll be at [NeurIPS 2026](https://neurips.cc/Conferences/2026) in Paris, France 🇫🇷, where I'll present our poster on _"Weight-Space Autoencoders Transfer Knowledge Across Architectures"_ at the [**Artifacts-as-Data Workshop**](https://artifactsasdata.org/schedule).
+
+### November
+- `[30th]` I presented my _PhD thesis seminar_ at Concordia University.
+
+### September
+- `[30th]` Our paper entitled _["Weight-Space Autoencoders Transfer Knowledge Across Architectures"](https://openreview.net/forum?id=oSPLE2YnHf)_ was accepted as a poster at NeurIPS 2026's [**Artifacts-as-Data Workshop**](https://artifactsasdata.org/).
+
 ### July
 - `[10th]` Our paper entitled _"Meta-Merging by Checkpoint Nowcasting"_ was accepted to [ICML](https://icml.cc)'s [**Weight-Space Symmetries Workshop**](https://www.weightsymmetry.com/), which took place in Seoul, South Korea 🇰🇷.
+
+### June
+- `[10th]` Our paper entitled _["Meta-Merging by Checkpoint Nowcasting"](https://openreview.net/forum?id=vpCMm8XePt)_ was accepted to the [**LatinX in AI Workshop**](https://www.latinxinai.org/icml-2026) at ICML 2026.
 
 ### May
 

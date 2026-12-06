@@ -15,6 +15,22 @@ I enjoy all things _artificial intelligence_. 😎
 
 ## Present-days: Doing a PhD at Mila and Concordia University
 
+<figure class="research-trajectory">
+  <figcaption>Research trajectory</figcaption>
+  <ol role="list">
+    <li><strong>Federated and continual learning</strong></li>
+    <li>
+      <strong>Neural network alignment and model merging</strong>
+      <span>CCA Merge, NP Merge</span>
+    </li>
+    <li>
+      <strong>Learning operators in weight space</strong>
+      <span>Meta-Merge, weight-space autoencoders</span>
+    </li>
+    <li><strong>Weight-space programming</strong></li>
+  </ol>
+</figure>
+
 ----------------
 
 ## Previously: Research Master's at Mila and McGill University
